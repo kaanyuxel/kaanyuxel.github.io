@@ -6,7 +6,7 @@ hafta: 6
 ozet: NaI(Tl) gamma spektrometresi, Pierre Auger su Çerenkov tankı ve MAPS piksel sensörleri.
 ---
 
-**Sunum:** [Türkçe (PDF)]({{ '/dosyalar/sintilasyon-uygulamalari-ve-maps-tr.pdf' | relative_url }})
+**Sunum:** [Türkçe (PDF)]({{ '/dosyalar/sintilasyon-uygulamalari-ve-maps-tr.pdf' | relative_url }}) · [English (PDF)]({{ '/dosyalar/scintillation-applications-and-maps-en.pdf' | relative_url }})
 
 **Kodlar:** [G4Ders-nai.rar]({{ '/dosyalar/G4Ders-nai.rar' | relative_url }}) · [G4Ders-cherenkov.rar]({{ '/dosyalar/G4Ders-cherenkov.rar' | relative_url }}) · [G4Ders-maps.rar]({{ '/dosyalar/G4Ders-maps.rar' | relative_url }})
 
