@@ -6,7 +6,7 @@ hafta: 7
 ozet: İyonlaşma, sürüklenme, çığ ve çalışma bölgeleri; orantılı sayaçtan GEM ve RPC'ye; Geant4'te Geiger sayacı.
 ---
 
-**Sunum:** [Türkçe (PDF)]({{ '/dosyalar/gaz-dedektorleri-tr.pdf' | relative_url }})
+**Sunum:** [Türkçe (PDF)]({{ '/dosyalar/gaz-dedektorleri-tr.pdf' | relative_url }}) · [English (PDF)]({{ '/dosyalar/gaseous-detectors-en.pdf' | relative_url }})
 
 **Kod:** [G4Ders-geiger.rar]({{ '/dosyalar/G4Ders-geiger.rar' | relative_url }})
 
